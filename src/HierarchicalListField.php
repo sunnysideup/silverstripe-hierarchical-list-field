@@ -26,7 +26,7 @@ class HierarchicalListField extends LiteralField
         return $this;
     }
 
-    public function getArray($array): array
+    public function getArray(): array
     {
         return $this->array;
     }
