@@ -70,7 +70,7 @@ class HierarchicalListField extends LiteralField
      */
     public function Field($properties = [])
     {
-        $this->setContent($this->constructHtml($this->array));
+        $this->setContent($this->constructHtml());
         return parent::Field($properties);
     }
 
