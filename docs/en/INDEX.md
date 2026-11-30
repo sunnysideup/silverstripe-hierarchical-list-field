@@ -53,3 +53,7 @@ class MyDataObject extends DataObject {
 
 }
 ```
+
+## Outstanding issues (Silverstripe 6 review)
+- src/HierarchicalListField.php: keys/values are output as raw HTML (by design, XSS if fed user data); callers must escape untrusted data with `Convert::raw2xml()` - low/medium.
+- docs/en/INDEX.md: usage example passes 3 arguments to the constructor, which only accepts `($name, $array)` - minor.
